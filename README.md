@@ -2,6 +2,8 @@
 
 ![Jawad Rehman](header.svg)
 
+![What I do](sections.svg)
+
 </div>
 
 # Hi, I'm Jawad Rehman 👋 
