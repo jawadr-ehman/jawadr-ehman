@@ -2,7 +2,11 @@
 
 ![Jawad Rehman](header.svg)
 
+![Roles](typing.svg)
+
 ![What I do](sections.svg)
+
+[![JR Space](https://img.shields.io/badge/JR_Space-Live-39d353?style=for-the-badge)](https://jawadr-ehman.github.io/jr-space/) [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14a800?style=for-the-badge)](https://www.upwork.com/freelancers/~0145ba03b643f1024) [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_Me-29b2fe?style=for-the-badge)](https://www.freelancer.com/u/jawadrehman1) [![Email](https://img.shields.io/badge/Email-Contact-0078d4?style=for-the-badge)](mailto:jawadrehman.biz@outlook.com)
 
 </div>
 
